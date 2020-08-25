@@ -2,8 +2,10 @@
 
 ## Attributes
 
-* band name
-* reference_object_type
+| Name                  | Data Type | Cardinality |
+|-----------------------|-----------|-------------|
+| band_name             | string    | 1           |
+| reference_object_type | string    | 1           |
 
 ## Classes
 
