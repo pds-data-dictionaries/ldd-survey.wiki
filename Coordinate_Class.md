@@ -2,5 +2,7 @@
 
 ## Attributes
 
-* right_ascension
-* declination
+| Name            | Data Type | Cardinality |
+|-----------------|-----------|-------------|
+| right_ascension | string    | 1           |
+| declinion       | string    | 1           |
