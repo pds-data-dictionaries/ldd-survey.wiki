@@ -10,5 +10,5 @@
 ## Classes
 
 * [[Image_Corners|Image_Corners_Class]]
-* [[Limiting_Magnitude|Limiting_Magnitude_Class]]
+* [[Limiting_Magnitudes|Limiting_Magnitudes_Class]]
 * [[Rollover|Rollover_Class]]
