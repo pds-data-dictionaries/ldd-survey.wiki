@@ -5,10 +5,10 @@ The Survey Dictionary is intended to provide classes that support sky surveys. T
 ## Outline
 
 * [[Survey|Survey_Class]]
-  * Image_Corners
+  * [[Image_Corners|Image_Corners_Class]]
     * Corner_Position
       * Coordinate
-  * Limiting_Magnitudes
+  * [[Limiting_Magnitudes|Limiting_Magnitudes_Class]]
     * N_Sigma_Limit
     * Percentage_Limit
-  * Rollover
+  * [[Rollover|Rollover_Class]]
