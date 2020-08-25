@@ -2,7 +2,9 @@
 
 ## Attributes
 
-* equinox
+| Name    | Data Type | Cardinality |
+|---------|-----------|-------------|
+| equinox | string    | 1           |
 
 ## Classes
 
