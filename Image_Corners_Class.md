@@ -8,4 +8,4 @@
 
 ## Classes
 
-[[Corner_Position_Class]]
+[[Corner_Position|Corner_Position_Class]]
