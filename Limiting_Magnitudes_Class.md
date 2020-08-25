@@ -9,5 +9,5 @@
 
 ## Classes
 
-* N_Sigma_Limit
-* Percentage_Limit
+* [[N_Sigma_Limit|N_Sigma_Limit_Class]]
+* [[Percentage_Limit|Percentage_Limit_Class]]
