@@ -1,4 +1,4 @@
-# n-sigma Limit
+# N_Sigma_Limit
 
 ## Attributes
 
