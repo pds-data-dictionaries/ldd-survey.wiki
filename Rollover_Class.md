@@ -2,6 +2,8 @@
 
 ## Attributes
 
-* rollover_magnitude
-* rollover_fwhm
-* rollover_snr
+| Name               | Data Type | Cardinality |
+|--------------------|-----------|-------------|
+| rollover_magnitude | real      | 1           |
+| rollover_fwhm      | real      | 1           |
+| rollover_snr       | real      | 1           |
