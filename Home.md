@@ -4,7 +4,7 @@ The Survey Dictionary is intended to provide classes that support sky surveys. T
 
 ## Outline
 
-* [[Survey|survey]]
+* [[Survey|Survey_Class]]
   * Image_Corners
     * Corner_Position
       * Coordinate
