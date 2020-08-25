@@ -2,6 +2,8 @@
 
 ## Attributes
 
-* percentage
-* limiting_magnitude
+| Name               | Data Type | Cardinality |
+|--------------------|-----------|-------------|
+| percentage         | real      | 1           |
+| limiting_magnitude | real      | 1           |
 
