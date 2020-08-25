@@ -1,0 +1,14 @@
+## About
+
+The Survey Dictionary is intended to provide classes that support sky surveys. This includes information about the location of the image, the type of observation, and the image quality.
+
+## Outline
+
+* Survey
+  * Image_Corners
+    * Corner_Position
+      * Coordinate
+  * Limiting_Magnitudes
+    * N_Sigma_Limit
+    * Percentage_Limit
+  * Rollover
