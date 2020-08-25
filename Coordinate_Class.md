@@ -4,5 +4,6 @@
 
 | Name            | Data Type | Cardinality |
 |-----------------|-----------|-------------|
-| right_ascension | string    | 1           |
-| declination       | string    | 1           |
+| right_ascension | real      | 1           |
+| declinion       | real      | 1           |
+
