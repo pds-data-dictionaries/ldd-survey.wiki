@@ -9,6 +9,27 @@
 | observation_technique | string    | 0..1        |
 | calibration_type      | string    | 0..1        |
 
+### observation_purpose Values
+
+* Followup
+* Survey
+* Calibration
+
+### observation_technique Values
+
+* Sidereal Drift Scan
+* Non-Sidereal Drift Scan
+* Sidereal Stare
+* Non-Sidereal Stare
+* Track-And-Stack
+
+### calibration_type Values
+
+* Flat Field
+* Dark
+* Bias
+* Fringe Correction
+
 ## Classes
 
 * [[Image_Corners|Image_Corners_Class]]
