@@ -2,10 +2,12 @@
 
 ## Attributes
 
-* field_id
-* observation_purpose
-* observation_technique
-* calibration_type
+| Name                  | Data Type | Cardinality |
+|-----------------------|-----------|-------------|
+| field_id              | string    | 0..1        |
+| observation_purpose   | string    | 0..1        |
+| observation_technique | string    | 0..1        |
+| calibration_type      | string    | 0..1        |
 
 ## Classes
 
