@@ -2,5 +2,7 @@
 
 ## Attributes
 
-* n_sigma_n
-* limiting_magnitude
+| Name               | Data Type | Cardinality |
+|--------------------|-----------|-------------|
+| n_sigma_n          | real      | 1           |
+| limiting_magnitude | real      | 1           |
